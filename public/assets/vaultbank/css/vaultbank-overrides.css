@@ -1,0 +1,66 @@
+/* VaultBank Colors - Quick Override */
+
+/* Change all teal (#0D5152) to green (#22C55E) */
+.mil-dark,
+h1, h2, h3, h4, h5, h6,
+.mil-dark * {
+    color: #1A202C !important; /* Dark gray for headings */
+}
+
+/* Primary buttons - green */
+.mil-btn {
+    background-color: #22C55E !important;
+}
+
+.mil-btn:hover {
+    background-color: #16A34A !important;
+}
+
+/* Secondary buttons - outlined */
+.mil-btn.mil-light {
+    background-color: transparent !important;
+    border: 2px solid #22C55E !important;
+    color: #22C55E !important;
+}
+
+/* Accent elements - green */
+.mil-accent {
+    color: #22C55E !important;
+}
+
+.mil-text-gradient-2 {
+    background: linear-gradient(to right, #22C55E, #4ADE80) !important;
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+    color: transparent !important;
+}
+
+/* Banner list checkmarks */
+.mil-banner-list li:before {
+    border-color: #22C55E !important;
+    color: #22C55E !important;
+}
+
+.mil-list-2 li:after {
+    background-color: #22C55E !important;
+    color: white !important;
+}
+
+/* Progress bar */
+.mil-progress-track .mil-progress {
+    background-color: #22C55E !important;
+}
+
+/* Back to top */
+.progress-wrap {
+    background-color: #22C55E !important;
+}
+
+/* Active menu */
+.mil-top-menu ul li.mil-active > a {
+    color: #22C55E !important;
+}
+
+.mil-top-menu ul li.mil-active > a:before {
+    background: #22C55E !important;
+}
